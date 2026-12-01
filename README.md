@@ -1,4 +1,4 @@
-# Adhi.DEV Portfolio
+# Adhit.DEV Portfolio
 
 One-page neo-brutalist portfolio. Plain HTML, CSS and JavaScript. No build step, no dependencies.
 
